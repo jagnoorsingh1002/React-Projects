@@ -1,0 +1,10 @@
+.menu-item-container div{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    font: bold;
+}
+
+.menu-item-container div span{
+    cursor: pointer;
+}
